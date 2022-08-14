@@ -1,11 +1,11 @@
 # emitterbuilder
 
-## Properties:
+## Properties
 
 - `.options`: emitterbuilder constructor options. [type: Object]
 - `._events`: list of events [type: Object]
 
-## Constructor: 
+## Constructor
 ### Usage
 ```js
 new emitterbuilder(options)
