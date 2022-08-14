@@ -6,11 +6,11 @@
 - `._events`: list of events [type: Object]
 
 ## Constructor: 
-
+### Usage
 ```js
 new emitterbuilder(options)
 ```
-
+### Parameters
 - `options` (optional emitterbuilder options) [type: object]
 - `options.ignoreWarns` (ignore warnings, disabled by default) [type: boolean]
 
