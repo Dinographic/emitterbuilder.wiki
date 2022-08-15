@@ -10,47 +10,53 @@
 ```js
 new emitterbuilder(options)
 ```
-### Parameters
-- `options` (optional emitterbuilder options) [type: object]
-- `options.ignoreWarns` (ignore warnings, disabled by default) [type: boolean]
+| **Parameters**            | **Default** | **Type** | **Description**        | **Optional** |
+|:-------------------------:|:-----------:|:--------:|:----------------------:|:------------:|
+| **`options`**             |             | object   | emitterbuilder options | true         |
+| **`options.ignoreWarns`** | false       | boolean  | ignore warnings        | true         |
 
 ## Methods:
 
 ### on(name, fn) 
 *event receiver/listener*
 
-Parameters:
-- `name`: emit name [type: string]
-- `fn`: function executed when emitted [type: function]
+| **Parameters** | **Default** | **Type** | **Description**                | **Optional** |
+|:--------------:|:-----------:|:--------:|:------------------------------:|:------------:|
+| **`name`**     |             | string   | emit name                      | false        |
+| **`fn`**       |             | function | function executed when emitted | false        |
 
 ### once(name, fn) 
 *single-use event receiver/listener*
 
-Parameters:
-- `name`: emit name [type: string]
-- `fn`: function executed when emitted [type: function]
+| **Parameters** | **Default** | **Type** | **Description**                | **Optional** |
+|:--------------:|:-----------:|:--------:|:------------------------------:|:------------:|
+| **`name`**     |             | string   | emit name                      | false        |
+| **`fn`**       |             | function | function executed when emitted | false        |
 
 ### emit(name, data) 
 *emitter*
 
-Parameters:
-- `name`: emit name [type: string]
-- `data`: data you'd like to transfer to the receiver (optional) [type: any]
+| **Parameters** | **Default** | **Type** | **Description**                             | **Optional** |
+|:--------------:|:-----------:|:--------:|:-------------------------------------------:|:------------:|
+| **`name`**     |             | string   | emit name                                   | false        |
+| **`data`**     |             | any      | data you'd like to transfer to the receiver | true   
 
 ### removeListener(name, fn) 
 *removes a specific receiver/listener you created*
 
-Parameters:
-- `name`: emit name [type: string]
-- `fn`: function executed by the receiver you'd like to delete [type: function]
+| **Parameters** | **Default** | **Type** | **Description**                                        | **Optional** |
+|:--------------:|:-----------:|:--------:|:------------------------------------------------------:|:------------:|
+| **`name`**     |             | string   | emit name                                              | false        |
+| **`fn`**       |             | function | function executed by the receiver you'd like to delete | false        |
 
 `⚠️ May not work properly ⚠️`
 
 ### removeAllListeners(name) 
 *removes all listeners listening an emit name*
 
-Parameters:
-- `name`: emit name [type: string]
+| **Parameters** | **Default** | **Type** | **Description**                                        | **Optional** |
+|:--------------:|:-----------:|:--------:|:------------------------------------------------------:|:------------:|
+| **`name`**     |             | string   | emit name                                              | false        |
 
 ### removeONlisteners() 
 *removes all `.on` listeners*
@@ -77,3 +83,4 @@ Parameters:
 *for debug*
 
 `returns <Object>`
+
